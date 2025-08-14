@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/leafletreact/static/css/main.8dd0afd5.css",
+    "main.js": "/leafletreact/static/js/main.b1bd3e71.js",
+    "static/js/488.77f0aeb1.chunk.js": "/leafletreact/static/js/488.77f0aeb1.chunk.js",
+    "index.html": "/leafletreact/index.html",
+    "main.8dd0afd5.css.map": "/leafletreact/static/css/main.8dd0afd5.css.map",
+    "main.b1bd3e71.js.map": "/leafletreact/static/js/main.b1bd3e71.js.map",
+    "488.77f0aeb1.chunk.js.map": "/leafletreact/static/js/488.77f0aeb1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8dd0afd5.css",
+    "static/js/main.b1bd3e71.js"
+  ]
+}
